@@ -9,9 +9,9 @@ Welcome to the TeamingBack wiki!
   - Feature Specification
   - Rest API Message Protocol
 - 🛠️ System Design
-  - Stack
-  - System Architecture
-  - [ERD](https://github.com/sgn07124/TeamingBack/wiki/Stack)
+  - [Stack](https://github.com/sgn07124/TeamingBack/wiki/Stack)
+  - [System Architecture]()
+  - [ERD]()
 
 ## Team
 
