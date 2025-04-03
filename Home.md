@@ -11,7 +11,7 @@ Welcome to the TeamingBack wiki!
 - 🛠️ System Design
   - Stack
   - System Architecture
-  - ERD
+  - [ERD](https://github.com/sgn07124/TeamingBack/wiki/Stack)
 
 ## Team
 
